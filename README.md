@@ -14,11 +14,11 @@ x install ssh-audit
 
 ## Code insight
 
-Total: **14,572** lines of code across **87** files in the top 5 languages.
+Total: **14,606** lines of code across **87** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 8,505 | 658 | 1,650 | 49 |
+| Python | 8,539 | 660 | 1,653 | 49 |
 | Json | 5,042 | 0 | 0 | 31 |
 | Sh | 685 | 260 | 235 | 5 |
 | Batch | 121 | 1 | 9 | 1 |
@@ -32,27 +32,27 @@ Total: **14,572** lines of code across **87** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.9.0` (2026-07-04)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-29
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 4,352 · **Forks**: 245 · **Open issues**: 290 · **Contributors**: 34
+- **Stars**: 4,352 · **Forks**: 248 · **Open issues**: 291 · **Contributors**: 34
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 54 · **Open PRs**: 8 · **Closed issues**: 252 · **Open issues**: 38 · **Commits**: 735
+- **Releases**: 14 · **Merged PRs**: 54 · **Open PRs**: 7 · **Closed issues**: 253 · **Open issues**: 38 · **Commits**: 737
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 7 | 1 | 3 | 7 |
-| last60d | 2026-09-30 | 0 | 1 | 7 | 5 | 3 | 12 |
-| 90d | 2026-08-31 | 0 | 1 | 7 | 6 | 3 | 12 |
-| last180d | 2026-06-02 | 1 | 2 | 7 | 12 | 13 | 35 |
-| 360d | 2025-12-04 | 1 | 3 | 7 | 17 | 16 | 35 |
-| last720d | 2024-12-09 | 1 | 4 | 7 | 32 | 26 | 52 |
+| 30d | 2026-10-31 | 0 | 0 | 6 | 1 | 4 | 9 |
+| last60d | 2026-10-01 | 0 | 1 | 6 | 5 | 4 | 14 |
+| 90d | 2026-09-01 | 0 | 1 | 6 | 6 | 4 | 14 |
+| last180d | 2026-06-03 | 1 | 2 | 6 | 12 | 14 | 37 |
+| 360d | 2025-12-05 | 1 | 3 | 6 | 17 | 17 | 37 |
+| last720d | 2024-12-10 | 1 | 4 | 6 | 32 | 27 | 54 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for ssh-audit lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:15:21Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:15:19Z._
