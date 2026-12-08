@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,375 · **Forks**: 249 · **Open issues**: 302 · **Contributors**: 34
+- **Stars**: 4,383 · **Forks**: 253 · **Open issues**: 303 · **Contributors**: 34
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 54 · **Open PRs**: 4 · **Closed issues**: 258 · **Open issues**: 44 · **Commits**: 748
+- **Releases**: 14 · **Merged PRs**: 54 · **Open PRs**: 7 · **Closed issues**: 258 · **Open issues**: 45 · **Commits**: 748
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 2 | 6 | 10 | 0 |
-| last60d | 2026-10-07 | 0 | 1 | 3 | 9 | 10 | 0 |
-| 90d | 2026-09-07 | 0 | 1 | 3 | 11 | 10 | 0 |
-| last180d | 2026-06-09 | 1 | 2 | 3 | 17 | 20 | 0 |
-| 360d | 2025-12-11 | 1 | 3 | 3 | 22 | 23 | 0 |
-| last720d | 2024-12-16 | 1 | 4 | 3 | 37 | 33 | 65 |
+| 30d | 2026-11-08 | 0 | 0 | 5 | 6 | 11 | 17 |
+| last60d | 2026-10-09 | 0 | 1 | 6 | 9 | 11 | 23 |
+| 90d | 2026-09-09 | 0 | 1 | 6 | 11 | 11 | 25 |
+| last180d | 2026-06-11 | 1 | 2 | 6 | 17 | 21 | 41 |
+| 360d | 2025-12-13 | 1 | 3 | 6 | 22 | 24 | 48 |
+| last720d | 2024-12-18 | 1 | 4 | 6 | 36 | 34 | 65 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for ssh-audit lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:03:00Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:31:13Z._
