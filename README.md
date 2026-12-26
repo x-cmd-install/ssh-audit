@@ -14,11 +14,11 @@ x install ssh-audit
 
 ## Code insight
 
-Total: **14,753** lines of code across **87** files in the top 5 languages.
+Total: **14,802** lines of code across **87** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 8,616 | 670 | 1,676 | 49 |
+| Python | 8,656 | 688 | 1,682 | 49 |
 | Json | 5,112 | 0 | 0 | 31 |
 | Sh | 685 | 260 | 235 | 5 |
 | Batch | 121 | 1 | 9 | 1 |
@@ -41,40 +41,38 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.9.0` (2026-07-04)
-- **Last commit**: 2026-12-24
-- **Assets in release**: 7
+- **Latest**: `v4.0.0` (2026-12-25)
+- **Last commit**: 2026-12-25
+- **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 4,407 · **Forks**: 256 · **Open issues**: 309 · **Contributors**: 35
+- **Stars**: 4,411 · **Forks**: 256 · **Open issues**: 309 · **Contributors**: 35
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 55 · **Open PRs**: 8 · **Closed issues**: 262 · **Open issues**: 47 · **Commits**: 756
+- **Releases**: 15 · **Merged PRs**: 55 · **Open PRs**: 7 · **Closed issues**: 264 · **Open issues**: 45 · **Commits**: 763
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 1 | 6 | 8 | 13 | 24 |
-| last60d | 2026-10-26 | 0 | 1 | 7 | 10 | 13 | 28 |
-| 90d | 2026-09-26 | 0 | 2 | 7 | 14 | 13 | 33 |
-| last180d | 2026-06-28 | 1 | 3 | 7 | 17 | 21 | 42 |
-| 360d | 2025-12-30 | 1 | 4 | 7 | 26 | 24 | 56 |
-| last720d | 2025-01-04 | 1 | 5 | 7 | 40 | 34 | 73 |
+| 30d | 2026-11-26 | 1 | 1 | 5 | 9 | 12 | 31 |
+| last60d | 2026-10-27 | 1 | 1 | 6 | 11 | 12 | 35 |
+| 90d | 2026-09-27 | 1 | 2 | 6 | 15 | 12 | 40 |
+| last180d | 2026-06-29 | 2 | 3 | 6 | 19 | 19 | 49 |
+| 360d | 2025-12-31 | 2 | 4 | 6 | 28 | 22 | 63 |
+| last720d | 2025-01-05 | 2 | 5 | 6 | 42 | 32 | 80 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [jtesta_2020-2025.asc](https://github.com/jtesta/ssh-audit/releases/download/v3.9.0/jtesta_2020-2025.asc) | 3.8 KiB | `other` |
-| [jtesta_2026-2029.asc](https://github.com/jtesta/ssh-audit/releases/download/v3.9.0/jtesta_2026-2029.asc) | 681 B | `other` |
-| [jtesta_2026-2029.asc.sig](https://github.com/jtesta/ssh-audit/releases/download/v3.9.0/jtesta_2026-2029.asc.sig) | 566 B | `other` |
-| [ssh-audit.exe](https://github.com/jtesta/ssh-audit/releases/download/v3.9.0/ssh-audit.exe) | 9.3 MiB | `other` |
-| [ssh-audit.exe.sig](https://github.com/jtesta/ssh-audit/releases/download/v3.9.0/ssh-audit.exe.sig) | 119 B | `other` |
-| [v3.9.0.tar.gz](https://github.com/jtesta/ssh-audit/releases/download/v3.9.0/v3.9.0.tar.gz) | 178.3 KiB | `native/unknown` |
-| [v3.9.0.tar.gz.sig](https://github.com/jtesta/ssh-audit/releases/download/v3.9.0/v3.9.0.tar.gz.sig) | 119 B | `other` |
+| [jtesta_2026-2029.asc](https://github.com/jtesta/ssh-audit/releases/download/v4.0.0/jtesta_2026-2029.asc) | 681 B | `other` |
+| [ssh-audit-4.0.0.tar.gz](https://github.com/jtesta/ssh-audit/releases/download/v4.0.0/ssh-audit-4.0.0.tar.gz) | 189.9 KiB | `native/unknown` |
+| [ssh-audit-4.0.0.tar.gz.sig](https://github.com/jtesta/ssh-audit/releases/download/v4.0.0/ssh-audit-4.0.0.tar.gz.sig) | 119 B | `other` |
+| [ssh-audit.exe](https://github.com/jtesta/ssh-audit/releases/download/v4.0.0/ssh-audit.exe) | 9.7 MiB | `other` |
+| [ssh-audit.exe.sig](https://github.com/jtesta/ssh-audit/releases/download/v4.0.0/ssh-audit.exe.sig) | 119 B | `other` |
 
 ## Improve this data
 
@@ -85,4 +83,4 @@ Install metadata for ssh-audit lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:20:23Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T07:04:49Z._

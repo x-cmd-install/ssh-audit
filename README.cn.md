@@ -14,11 +14,11 @@ x install ssh-audit
 
 ## 代码洞察
 
-合计: **14,753** 行代码（覆盖前 5 种语言、共 **87** 个文件）。
+合计: **14,802** 行代码（覆盖前 5 种语言、共 **87** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 8,616 | 670 | 1,676 | 49 |
+| Python | 8,656 | 688 | 1,682 | 49 |
 | Json | 5,112 | 0 | 0 | 31 |
 | Sh | 685 | 260 | 235 | 5 |
 | Batch | 121 | 1 | 9 | 1 |
@@ -41,40 +41,38 @@ x install ssh-audit
 
 ## 发布
 
-- **最新版本**: `v3.9.0` (2026-07-04)
-- **最近提交**: 2026-12-24
-- **Release 含资产**: 7 个
+- **最新版本**: `v4.0.0` (2026-12-25)
+- **最近提交**: 2026-12-25
+- **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 4,407 · **Fork**: 256 · **开放 issue**: 309 · **贡献者**: 35
+- **Star**: 4,411 · **Fork**: 256 · **开放 issue**: 309 · **贡献者**: 35
 
 ## 累计统计
 
-- **发布数**: 14 · **已合并 PR**: 55 · **开放 PR**: 8 · **已关闭 issue**: 262 · **开放 issue**: 47 · **提交数**: 756
+- **发布数**: 15 · **已合并 PR**: 55 · **开放 PR**: 7 · **已关闭 issue**: 264 · **开放 issue**: 45 · **提交数**: 763
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 1 | 6 | 8 | 13 | 24 |
-| last60d | 2026-10-26 | 0 | 1 | 7 | 10 | 13 | 28 |
-| 90d | 2026-09-26 | 0 | 2 | 7 | 14 | 13 | 33 |
-| last180d | 2026-06-28 | 1 | 3 | 7 | 17 | 21 | 42 |
-| 360d | 2025-12-30 | 1 | 4 | 7 | 26 | 24 | 56 |
-| last720d | 2025-01-04 | 1 | 5 | 7 | 40 | 34 | 73 |
+| 30d | 2026-11-26 | 1 | 1 | 5 | 9 | 12 | 31 |
+| last60d | 2026-10-27 | 1 | 1 | 6 | 11 | 12 | 35 |
+| 90d | 2026-09-27 | 1 | 2 | 6 | 15 | 12 | 40 |
+| last180d | 2026-06-29 | 2 | 3 | 6 | 19 | 19 | 49 |
+| 360d | 2025-12-31 | 2 | 4 | 6 | 28 | 22 | 63 |
+| last720d | 2025-01-05 | 2 | 5 | 6 | 42 | 32 | 80 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [jtesta_2020-2025.asc](https://github.com/jtesta/ssh-audit/releases/download/v3.9.0/jtesta_2020-2025.asc) | 3.8 KiB | `other` |
-| [jtesta_2026-2029.asc](https://github.com/jtesta/ssh-audit/releases/download/v3.9.0/jtesta_2026-2029.asc) | 681 B | `other` |
-| [jtesta_2026-2029.asc.sig](https://github.com/jtesta/ssh-audit/releases/download/v3.9.0/jtesta_2026-2029.asc.sig) | 566 B | `other` |
-| [ssh-audit.exe](https://github.com/jtesta/ssh-audit/releases/download/v3.9.0/ssh-audit.exe) | 9.3 MiB | `other` |
-| [ssh-audit.exe.sig](https://github.com/jtesta/ssh-audit/releases/download/v3.9.0/ssh-audit.exe.sig) | 119 B | `other` |
-| [v3.9.0.tar.gz](https://github.com/jtesta/ssh-audit/releases/download/v3.9.0/v3.9.0.tar.gz) | 178.3 KiB | `native/unknown` |
-| [v3.9.0.tar.gz.sig](https://github.com/jtesta/ssh-audit/releases/download/v3.9.0/v3.9.0.tar.gz.sig) | 119 B | `other` |
+| [jtesta_2026-2029.asc](https://github.com/jtesta/ssh-audit/releases/download/v4.0.0/jtesta_2026-2029.asc) | 681 B | `other` |
+| [ssh-audit-4.0.0.tar.gz](https://github.com/jtesta/ssh-audit/releases/download/v4.0.0/ssh-audit-4.0.0.tar.gz) | 189.9 KiB | `native/unknown` |
+| [ssh-audit-4.0.0.tar.gz.sig](https://github.com/jtesta/ssh-audit/releases/download/v4.0.0/ssh-audit-4.0.0.tar.gz.sig) | 119 B | `other` |
+| [ssh-audit.exe](https://github.com/jtesta/ssh-audit/releases/download/v4.0.0/ssh-audit.exe) | 9.7 MiB | `other` |
+| [ssh-audit.exe.sig](https://github.com/jtesta/ssh-audit/releases/download/v4.0.0/ssh-audit.exe.sig) | 119 B | `other` |
 
 ## 改进这些数据
 
@@ -85,4 +83,4 @@ ssh-audit 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T07:20:24Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T07:04:50Z._
