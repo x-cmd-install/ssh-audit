@@ -1,12 +1,48 @@
+- repo: raspbian_stable
+  subrepo: main
+  srcname: ssh-audit
+  binnames:
+    - ssh-audit
+  visiblename: ssh-audit
+  version: 3.3.0
+  origversion: 3.3.0-2
+  status: outdated
+  maintainers:
+    - czchen@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: ssh-audit
+  binnames:
+    - ssh-audit
+  visiblename: ssh-audit
+  version: 3.3.0
+  origversion: 3.3.0-2
+  status: outdated
+  maintainers:
+    - czchen@debian.org
+  categories:
+    - misc
 - repo: scoop
   subrepo: main
   binname: ssh-audit
   visiblename: ssh-audit
-  version: 3.9.0
+  version: 4.0.0
   origversion: null
   status: newest
   licenses:
     - MIT
+- repo: pypi
+  srcname: ssh-audit
+  binname: ssh-audit
+  visiblename: ssh-audit
+  version: 4.0.0
+  origversion: null
+  status: newest
+  summary: An SSH server & client configuration security auditing tool
+  maintainers:
+    - jtesta@positronsecurity.com
 - repo: alpine_3_18
   subrepo: community
   srcname: ssh-audit
@@ -59,6 +95,19 @@
     - michal@polanski.me
   licenses:
     - MIT
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: ssh-audit
+  binnames:
+    - ssh-audit
+  visiblename: ssh-audit
+  version: 3.3.0
+  origversion: 3.3.0-2
+  status: outdated
+  maintainers:
+    - czchen@debian.org
+  categories:
+    - misc
 - repo: alpine_3_19
   subrepo: community
   srcname: ssh-audit
@@ -287,7 +336,7 @@
   visiblename: ssh-audit
   version: 3.9.0
   origversion: 3.9.0-r0
-  status: newest
+  status: outdated
   summary: SSH server and client configuration auditing
   maintainers:
     - michal@polanski.me
@@ -300,7 +349,7 @@
   visiblename: ssh-audit-doc
   version: 3.9.0
   origversion: 3.9.0-r0
-  status: newest
+  status: outdated
   summary: SSH server and client configuration auditing (documentation)
   maintainers:
     - michal@polanski.me
@@ -313,7 +362,7 @@
   visiblename: ssh-audit-pyc
   version: 3.9.0
   origversion: 3.9.0-r0
-  status: newest
+  status: outdated
   summary: Precompiled Python bytecode for ssh-audit
   maintainers:
     - michal@polanski.me
@@ -325,8 +374,8 @@
   binname: ssh-audit
   visiblename: ssh-audit
   version: 3.9.0
-  origversion: 3.9.0-r0
-  status: newest
+  origversion: 3.9.0-r1
+  status: outdated
   summary: SSH server and client configuration auditing
   maintainers:
     - michal@polanski.me
@@ -338,8 +387,8 @@
   binname: ssh-audit-doc
   visiblename: ssh-audit-doc
   version: 3.9.0
-  origversion: 3.9.0-r0
-  status: newest
+  origversion: 3.9.0-r1
+  status: outdated
   summary: SSH server and client configuration auditing (documentation)
   maintainers:
     - michal@polanski.me
@@ -351,8 +400,8 @@
   binname: ssh-audit-pyc
   visiblename: ssh-audit-pyc
   version: 3.9.0
-  origversion: 3.9.0-r0
-  status: newest
+  origversion: 3.9.0-r1
+  status: outdated
   summary: Precompiled Python bytecode for ssh-audit
   maintainers:
     - michal@polanski.me
@@ -365,7 +414,7 @@
   visiblename: python3-module-ssh-audit
   version: 3.9.0
   origversion: 3.9.0-alt1
-  status: newest
+  status: outdated
   summary: SSH server and client configuration security auditing tool
   maintainers:
     - gerben@altlinux.org
@@ -378,8 +427,8 @@
   srcname: ssh-audit
   binname: ssh-audit
   visiblename: ssh-audit
-  version: 3.9.0
-  origversion: 3.9.0-1
+  version: 4.0.0
+  origversion: 4.0.0-1
   status: newest
   summary: SSH configuration auditing
   licenses:
@@ -403,7 +452,7 @@
   visiblename: ssh-audit
   version: 3.9.0
   origversion: 3.9.0-r1
-  status: newest
+  status: outdated
   summary: SSH server & client configuration auditor
   licenses:
     - MIT
@@ -414,7 +463,7 @@
   visiblename: ssh-audit-doc
   version: 3.9.0
   origversion: 3.9.0-r1
-  status: newest
+  status: outdated
   summary: SSH server & client configuration auditor (documentation)
   licenses:
     - MIT
@@ -425,7 +474,7 @@
   visiblename: ssh-audit-man
   version: 3.9.0
   origversion: 3.9.0-r1
-  status: newest
+  status: outdated
   summary: SSH server & client configuration auditor (manual pages)
   licenses:
     - MIT
@@ -436,7 +485,7 @@
   visiblename: ssh-audit-pycache
   version: 3.9.0
   origversion: 3.9.0-r1
-  status: newest
+  status: outdated
   summary: SSH server & client configuration auditor (Python bytecode)
   licenses:
     - MIT
@@ -461,19 +510,6 @@
   visiblename: ssh-audit
   version: 2.5.0
   origversion: 2.5.0-1
-  status: outdated
-  maintainers:
-    - czchen@debian.org
-  categories:
-    - misc
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: ssh-audit
-  binnames:
-    - ssh-audit
-  visiblename: ssh-audit
-  version: 3.3.0
-  origversion: 3.3.0-2
   status: outdated
   maintainers:
     - czchen@debian.org
@@ -544,6 +580,19 @@
     - czchen@debian.org
   categories:
     - misc
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: ssh-audit
+  binnames:
+    - ssh-audit
+  visiblename: ssh-audit
+  version: 2.5.0
+  origversion: 2.5.0-1
+  status: outdated
+  maintainers:
+    - czchen@debian.org
+  categories:
+    - misc
 - repo: epel_9
   srcname: ssh-audit
   binnames:
@@ -564,20 +613,6 @@
   visiblename: ssh-audit
   version: 3.9.0
   origversion: 3.9.0-1.el10_3
-  status: newest
-  summary: An SSH server & client configuration security auditing tool
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_40
-  subrepo: updates
-  srcname: ssh-audit
-  binnames:
-    - ssh-audit
-  visiblename: ssh-audit
-  version: 3.3.0
-  origversion: 3.3.0-1.fc40
   status: outdated
   summary: An SSH server & client configuration security auditing tool
   licenses:
@@ -593,6 +628,20 @@
   version: 3.1.0
   origversion: 3.1.0-2.fc40
   status: legacy
+  summary: An SSH server & client configuration security auditing tool
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: updates
+  srcname: ssh-audit
+  binnames:
+    - ssh-audit
+  visiblename: ssh-audit
+  version: 3.3.0
+  origversion: 3.3.0-1.fc40
+  status: outdated
   summary: An SSH server & client configuration security auditing tool
   licenses:
     - MIT
@@ -690,7 +739,7 @@
   visiblename: ssh-audit
   version: 3.9.0
   origversion: 3.9.0-1.fc46
-  status: newest
+  status: outdated
   summary: An SSH server & client configuration security auditing tool
   licenses:
     - MIT
@@ -702,7 +751,7 @@
   visiblename: security/py-ssh-audit
   version: 3.9.0
   origversion: null
-  status: newest
+  status: outdated
   summary: SSH server auditing
   maintainers:
     - pkubaj@freebsd.org
@@ -713,7 +762,7 @@
   visiblename: net-analyzer/ssh-audit
   version: 3.9.0_p20261011
   origversion: null
-  status: ignored
+  status: outdated
   summary: SSH server auditing (banner, key exchange, encryption, mac, compression, etc)
   maintainers:
     - hlein@korelogic.com
@@ -727,7 +776,7 @@
   visiblename: net-analyzer/ssh-audit
   version: 3.3.0_p20250901
   origversion: null
-  status: outdated
+  status: legacy
   summary: SSH server auditing (banner, key exchange, encryption, mac, compression, etc)
   maintainers:
     - hlein@korelogic.com
@@ -741,7 +790,7 @@
   visiblename: ssh-audit
   version: 3.9.0
   origversion: null
-  status: newest
+  status: outdated
   summary: SSH server & client auditing
 - repo: homebrew
   srcname: ssh-audit
@@ -794,7 +843,7 @@
   visiblename: net-analyzer/ssh-audit
   version: 3.3.0_p20250901
   origversion: null
-  status: outdated
+  status: legacy
   summary: SSH server auditing (banner, key exchange, encryption, mac, compression, etc)
   maintainers:
     - hlein@korelogic.com
@@ -808,7 +857,7 @@
   visiblename: net-analyzer/ssh-audit
   version: 3.9.0_p20261011
   origversion: null
-  status: ignored
+  status: outdated
   summary: SSH server auditing (banner, key exchange, encryption, mac, compression, etc)
   maintainers:
     - hlein@korelogic.com
@@ -821,7 +870,7 @@
   srcname: security/ssh-audit
   binname: ssh-audit
   visiblename: ssh-audit
-  version: 3.9.0
+  version: 4.0.0
   origversion: null
   status: newest
   summary: ssh-audit is a tool for ssh server & client configuration auditing.
@@ -854,7 +903,7 @@
   visiblename: ssh-audit
   version: 3.9.0
   origversion: 3.9.0-1.mga11
-  status: newest
+  status: outdated
   summary: SSH server auditing
   licenses:
     - MIT
@@ -867,7 +916,7 @@
   visiblename: ssh-audit
   version: 3.9.0
   origversion: 3.9.0-1
-  status: newest
+  status: outdated
   summary: SSH configuration auditing
   licenses:
     - MIT
@@ -878,7 +927,7 @@
   visiblename: ssh-audit
   version: 3.9.0
   origversion: 3.9.0-1
-  status: newest
+  status: outdated
   summary: SSH configuration auditing
   licenses:
     - MIT
@@ -887,8 +936,8 @@
   srcname: ssh-audit
   binname: ssh-audit
   visiblename: ssh-audit
-  version: 3.9.0
-  origversion: 3.9.0-1
+  version: 4.0.0
+  origversion: 4.0.0-1
   status: newest
   summary: SSH configuration auditing
   licenses:
@@ -953,25 +1002,12 @@
     - sandro.jaeckel@gmail.com
   licenses:
     - MIT
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: ssh-audit
-  binname: ssh-audit
-  visiblename: ssh-audit
-  version: 3.9.0
-  origversion: 3.9.0_1
-  status: newest
-  summary: SSH server & client auditing
-  maintainers:
-    - abenson+void@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_26_11
   srcname: ssh-audit
   visiblename: ssh-audit
   version: 3.9.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Tool for ssh server auditing
   maintainers:
     - tv@krebsco.de
@@ -983,9 +1019,10 @@
   visiblename: ssh-audit
   version: 3.9.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Tool for ssh server auditing
   maintainers:
+    - victor@engmark.name
     - tv@krebsco.de
     - sandro.jaeckel@gmail.com
   licenses:
@@ -996,7 +1033,7 @@
   visiblename: security/ssh-audit
   version: 3.9.0
   origversion: null
-  status: newest
+  status: outdated
   summary: ssh configuration security auditing tool
   maintainers:
     - pvk@openbsd.org
@@ -1034,7 +1071,7 @@
   visiblename: ssh-audit
   version: 3.9.0
   origversion: 3.9.0-1.2
-  status: newest
+  status: outdated
   summary: SSH server auditing
   licenses:
     - MIT
@@ -1047,7 +1084,7 @@
   visiblename: ssh-audit
   version: 3.9.0
   origversion: 3.9.0-23.3
-  status: newest
+  status: outdated
   summary: SSH server auditing
   licenses:
     - MIT
@@ -1122,7 +1159,7 @@
   visiblename: security/ssh-audit
   version: 3.9.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Tool for SSH server & client configuration auditing
   maintainers:
     - pkgsrc-users@netbsd.org
@@ -1154,61 +1191,12 @@
     - czchen@debian.org
   categories:
     - admin
-- repo: pypi
-  srcname: ssh-audit
-  binname: ssh-audit
-  visiblename: ssh-audit
-  version: 3.9.0
-  origversion: null
-  status: newest
-  summary: An SSH server & client configuration security auditing tool
-  maintainers:
-    - jtesta@positronsecurity.com
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: ssh-audit
-  binnames:
-    - ssh-audit
-  visiblename: ssh-audit
-  version: 2.5.0
-  origversion: 2.5.0-1
-  status: outdated
-  maintainers:
-    - czchen@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: ssh-audit
-  binnames:
-    - ssh-audit
-  visiblename: ssh-audit
-  version: 3.3.0
-  origversion: 3.3.0-2
-  status: outdated
-  maintainers:
-    - czchen@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: ssh-audit
-  binnames:
-    - ssh-audit
-  visiblename: ssh-audit
-  version: 3.3.0
-  origversion: 3.3.0-2
-  status: outdated
-  maintainers:
-    - czchen@debian.org
-  categories:
-    - misc
 - repo: t2
   srcname: ssh-audit
   visiblename: ssh-audit
   version: 3.9.0
   origversion: null
-  status: newest
+  status: outdated
   summary: SSH server and client configuration auditing
   maintainers:
     - rene@exactco.de
@@ -1343,5 +1331,18 @@
   summary: SSH configuration auditing
   maintainers:
     - sylfn@aur
+  licenses:
+    - MIT
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: ssh-audit
+  binname: ssh-audit
+  visiblename: ssh-audit
+  version: 3.9.0
+  origversion: 3.9.0_1
+  status: outdated
+  summary: SSH server & client auditing
+  maintainers:
+    - abenson+void@gmail.com
   licenses:
     - MIT
