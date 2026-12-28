@@ -37,32 +37,33 @@ Lowest-scoring checks:
 ## Source
 
 - **Upstream**: <https://github.com/jtesta/ssh-audit>
+- **Homepage**: <https://www.ssh-audit.com/>
 - **License**: MIT
 
 ## Release
 
 - **Latest**: `v4.0.0` (2026-12-25)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-27
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 4,414 · **Forks**: 257 · **Open issues**: 312 · **Contributors**: 35
+- **Stars**: 4,416 · **Forks**: 257 · **Open issues**: 312 · **Contributors**: 35
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 55 · **Open PRs**: 10 · **Closed issues**: 265 · **Open issues**: 47 · **Commits**: 764
+- **Releases**: 15 · **Merged PRs**: 55 · **Open PRs**: 10 · **Closed issues**: 267 · **Open issues**: 45 · **Commits**: 765
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 1 | 8 | 9 | 15 | 21 |
-| last60d | 2026-10-28 | 1 | 1 | 9 | 11 | 15 | 36 |
-| 90d | 2026-09-28 | 1 | 2 | 9 | 15 | 15 | 41 |
-| last180d | 2026-06-30 | 2 | 3 | 9 | 20 | 20 | 43 |
-| 360d | 2026-01-01 | 2 | 4 | 9 | 29 | 24 | 64 |
-| last720d | 2025-01-06 | 2 | 5 | 9 | 43 | 34 | 81 |
+| 30d | 2026-11-28 | 1 | 1 | 8 | 10 | 12 | 22 |
+| last60d | 2026-10-29 | 1 | 1 | 9 | 13 | 13 | 37 |
+| 90d | 2026-09-29 | 1 | 2 | 9 | 17 | 13 | 42 |
+| last180d | 2026-07-01 | 2 | 3 | 9 | 22 | 18 | 44 |
+| 360d | 2026-01-02 | 2 | 4 | 9 | 31 | 22 | 65 |
+| last720d | 2025-01-07 | 2 | 5 | 9 | 44 | 32 | 82 |
 
 ## Release assets
 
@@ -74,25 +75,6 @@ Lowest-scoring checks:
 | [ssh-audit.exe](https://github.com/jtesta/ssh-audit/releases/download/v4.0.0/ssh-audit.exe) | 9.7 MiB | `other` |
 | [ssh-audit.exe.sig](https://github.com/jtesta/ssh-audit/releases/download/v4.0.0/ssh-audit.exe.sig) | 119 B | `other` |
 
-## Distribution status
-
-Reported by **106** distros on [repology.org](https://repology.org/project/ssh-audit). **5** are ✅ on the latest upstream release, **93** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.3.0` | ⚠️ outdated |
-| Debian 14 | `3.3.0` | ⚠️ outdated |
-| Debian 13 | `3.3.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.3.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.1.0` | ⚠️ outdated |
-| Arch | `4.0.0` | ✅ latest |
-| Homebrew | `3.9.0` | ⚠️ outdated |
-| Fedora rawhide | `3.9.0` | ⚠️ outdated |
-| Nix unstable | `3.9.0` | ⚠️ outdated |
-| Void | `3.9.0` | ⚠️ outdated |
-| Alpine edge | `3.9.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.9.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for ssh-audit lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ssh-audit` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -102,4 +84,4 @@ Install metadata for ssh-audit lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:47:02Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:30:58Z._
