@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,415 · **Forks**: 257 · **Open issues**: 311 · **Contributors**: 35
+- **Stars**: 4,417 · **Forks**: 257 · **Open issues**: 311 · **Contributors**: 35
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 1 | 8 | 9 | 11 | 22 |
-| last60d | 2026-10-31 | 1 | 1 | 10 | 12 | 13 | 37 |
-| 90d | 2026-10-01 | 1 | 2 | 10 | 16 | 13 | 42 |
-| last180d | 2026-07-03 | 2 | 3 | 10 | 21 | 16 | 44 |
-| 360d | 2026-01-04 | 2 | 4 | 10 | 30 | 22 | 65 |
-| last720d | 2025-01-09 | 2 | 5 | 10 | 43 | 32 | 82 |
+| 30d | 2026-12-01 | 1 | 1 | 8 | 9 | 11 | 22 |
+| last60d | 2026-11-01 | 1 | 1 | 10 | 12 | 13 | 37 |
+| 90d | 2026-10-02 | 1 | 2 | 10 | 16 | 13 | 42 |
+| last180d | 2026-07-04 | 2 | 3 | 10 | 21 | 16 | 44 |
+| 360d | 2026-01-05 | 2 | 4 | 10 | 30 | 22 | 65 |
+| last720d | 2025-01-10 | 2 | 5 | 10 | 43 | 32 | 82 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for ssh-audit lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:22:35Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:27:17Z._
