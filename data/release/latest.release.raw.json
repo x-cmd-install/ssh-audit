@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 681,
       "digest": "sha256:0709528d8f670d4aeede914b4f01d9ec8954abcb7f53f90fa20ee51abf0f0b0e",
-      "download_count": 19,
+      "download_count": 23,
       "created_at": "2026-12-25T20:44:01Z",
       "updated_at": "2026-12-25T20:44:01Z",
       "browser_download_url": "https://github.com/jtesta/ssh-audit/releases/download/v4.0.0/jtesta_2026-2029.asc"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 194495,
       "digest": "sha256:2443cf02146ad109343a4faf3d70d1367df569a06e5f1a868d306320acacce3b",
-      "download_count": 142,
+      "download_count": 206,
       "created_at": "2026-12-25T20:41:35Z",
       "updated_at": "2026-12-25T20:41:35Z",
       "browser_download_url": "https://github.com/jtesta/ssh-audit/releases/download/v4.0.0/ssh-audit-4.0.0.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 119,
       "digest": "sha256:a9315d7f4e160c71f988683a349af114a7be275dae7808b3a7cb16f4b54e4f93",
-      "download_count": 87,
+      "download_count": 113,
       "created_at": "2026-12-25T20:41:34Z",
       "updated_at": "2026-12-25T20:41:35Z",
       "browser_download_url": "https://github.com/jtesta/ssh-audit/releases/download/v4.0.0/ssh-audit-4.0.0.tar.gz.sig"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 10121460,
       "digest": "sha256:8a7495f2f57427edd1508c2df8944db17403dba05faa0f6570e33f912a2892d9",
-      "download_count": 158,
+      "download_count": 186,
       "created_at": "2026-12-25T21:26:24Z",
       "updated_at": "2026-12-25T21:26:47Z",
       "browser_download_url": "https://github.com/jtesta/ssh-audit/releases/download/v4.0.0/ssh-audit.exe"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 119,
       "digest": "sha256:2cc26265c8828f5c5235b4aaaaa86bce82f919acea89df1fd52c888868fa3b75",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-25T21:26:47Z",
       "updated_at": "2026-12-25T21:26:48Z",
       "browser_download_url": "https://github.com/jtesta/ssh-audit/releases/download/v4.0.0/ssh-audit.exe.sig"
