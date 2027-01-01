@@ -1,5 +1,5 @@
-- repo: raspbian_stable
-  subrepo: main
+- repo: pureos_landing
+  subrepo: landing/main
   srcname: ssh-audit
   binnames:
     - ssh-audit
@@ -10,39 +10,7 @@
   maintainers:
     - czchen@debian.org
   categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: ssh-audit
-  binnames:
-    - ssh-audit
-  visiblename: ssh-audit
-  version: 3.3.0
-  origversion: 3.3.0-2
-  status: outdated
-  maintainers:
-    - czchen@debian.org
-  categories:
-    - misc
-- repo: scoop
-  subrepo: main
-  binname: ssh-audit
-  visiblename: ssh-audit
-  version: 4.0.0
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
-- repo: pypi
-  srcname: ssh-audit
-  binname: ssh-audit
-  visiblename: ssh-audit
-  version: 4.0.0
-  origversion: null
-  status: newest
-  summary: An SSH server & client configuration security auditing tool
-  maintainers:
-    - jtesta@positronsecurity.com
+    - admin
 - repo: alpine_3_18
   subrepo: community
   srcname: ssh-audit
@@ -95,19 +63,6 @@
     - michal@polanski.me
   licenses:
     - MIT
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: ssh-audit
-  binnames:
-    - ssh-audit
-  visiblename: ssh-audit
-  version: 3.3.0
-  origversion: 3.3.0-2
-  status: outdated
-  maintainers:
-    - czchen@debian.org
-  categories:
-    - misc
 - repo: alpine_3_19
   subrepo: community
   srcname: ssh-audit
@@ -171,6 +126,18 @@
   summary: Precompiled Python bytecode for ssh-audit
   maintainers:
     - michal@polanski.me
+  licenses:
+    - MIT
+- repo: aur
+  srcname: ssh-audit-git
+  binname: ssh-audit-git
+  visiblename: ssh-audit-git
+  version: 3.2.0.r15.g06ebdbd
+  origversion: 3.2.0.r15.g06ebdbd-1
+  status: rolling
+  summary: SSH configuration auditing
+  maintainers:
+    - sylfn@aur
   licenses:
     - MIT
 - repo: alpine_3_21
@@ -433,16 +400,26 @@
   summary: SSH configuration auditing
   licenses:
     - MIT
-- repo: aur
-  srcname: ssh-audit-git
-  binname: ssh-audit-git
-  visiblename: ssh-audit-git
-  version: 3.2.0.r15.g06ebdbd
-  origversion: 3.2.0.r15.g06ebdbd-1
-  status: rolling
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: ssh-audit
+  binname: ssh-audit
+  visiblename: ssh-audit
+  version: 4.0.0
+  origversion: 4.0.0-1
+  status: newest
   summary: SSH configuration auditing
-  maintainers:
-    - sylfn@aur
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: ssh-audit
+  binname: ssh-audit
+  visiblename: ssh-audit
+  version: 4.0.0
+  origversion: 4.0.0-1
+  status: newest
+  summary: SSH configuration auditing
   licenses:
     - MIT
 - repo: chimera
@@ -515,6 +492,19 @@
     - czchen@debian.org
   categories:
     - misc
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: ssh-audit
+  binnames:
+    - ssh-audit
+  visiblename: ssh-audit
+  version: 3.3.0
+  origversion: 3.3.0-2
+  status: outdated
+  maintainers:
+    - czchen@debian.org
+  categories:
+    - misc
 - repo: debian_14
   subrepo: forky/main
   srcname: ssh-audit
@@ -534,9 +524,9 @@
   binnames:
     - ssh-audit
   visiblename: ssh-audit
-  version: 3.3.0
-  origversion: 3.3.0-2
-  status: outdated
+  version: 4.0.0
+  origversion: 4.0.0-1
+  status: newest
   maintainers:
     - czchen@debian.org
   categories:
@@ -573,22 +563,9 @@
   binnames:
     - ssh-audit
   visiblename: ssh-audit
-  version: 3.3.0
-  origversion: 3.3.0-2
-  status: outdated
-  maintainers:
-    - czchen@debian.org
-  categories:
-    - misc
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: ssh-audit
-  binnames:
-    - ssh-audit
-  visiblename: ssh-audit
-  version: 2.5.0
-  origversion: 2.5.0-1
-  status: outdated
+  version: 4.0.0
+  origversion: 4.0.0-1
+  status: newest
   maintainers:
     - czchen@debian.org
   categories:
@@ -611,8 +588,22 @@
   binnames:
     - ssh-audit
   visiblename: ssh-audit
-  version: 3.9.0
-  origversion: 3.9.0-1.el10_3
+  version: 4.0.0
+  origversion: 4.0.0-1.el10_3
+  status: newest
+  summary: An SSH server & client configuration security auditing tool
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: updates
+  srcname: ssh-audit
+  binnames:
+    - ssh-audit
+  visiblename: ssh-audit
+  version: 3.3.0
+  origversion: 3.3.0-1.fc40
   status: outdated
   summary: An SSH server & client configuration security auditing tool
   licenses:
@@ -628,20 +619,6 @@
   version: 3.1.0
   origversion: 3.1.0-2.fc40
   status: legacy
-  summary: An SSH server & client configuration security auditing tool
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_40
-  subrepo: updates
-  srcname: ssh-audit
-  binnames:
-    - ssh-audit
-  visiblename: ssh-audit
-  version: 3.3.0
-  origversion: 3.3.0-1.fc40
-  status: outdated
   summary: An SSH server & client configuration security auditing tool
   licenses:
     - MIT
@@ -749,10 +726,10 @@
   srcname: security/py-ssh-audit
   binname: py312-ssh-audit
   visiblename: security/py-ssh-audit
-  version: 3.9.0
+  version: 4.0.0
   origversion: null
-  status: outdated
-  summary: SSH server auditing
+  status: newest
+  summary: SSH server and client configuration auditing
   maintainers:
     - pkubaj@freebsd.org
   categories:
@@ -788,9 +765,9 @@
 - repo: homebrew
   srcname: ssh-audit
   visiblename: ssh-audit
-  version: 3.9.0
+  version: 4.0.0
   origversion: null
-  status: outdated
+  status: newest
   summary: SSH server & client auditing
 - repo: homebrew
   srcname: ssh-audit
@@ -901,9 +878,9 @@
   binnames:
     - ssh-audit
   visiblename: ssh-audit
-  version: 3.9.0
-  origversion: 3.9.0-1.mga11
-  status: outdated
+  version: 4.0.0
+  origversion: 4.0.0-1.mga11
+  status: newest
   summary: SSH server auditing
   licenses:
     - MIT
@@ -917,28 +894,6 @@
   version: 3.9.0
   origversion: 3.9.0-1
   status: outdated
-  summary: SSH configuration auditing
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: ssh-audit
-  binname: ssh-audit
-  visiblename: ssh-audit
-  version: 3.9.0
-  origversion: 3.9.0-1
-  status: outdated
-  summary: SSH configuration auditing
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: ssh-audit
-  binname: ssh-audit
-  visiblename: ssh-audit
-  version: 4.0.0
-  origversion: 4.0.0-1
-  status: newest
   summary: SSH configuration auditing
   licenses:
     - MIT
@@ -1017,9 +972,9 @@
 - repo: nix_unstable
   srcname: ssh-audit
   visiblename: ssh-audit
-  version: 3.9.0
+  version: 4.0.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Tool for ssh server auditing
   maintainers:
     - victor@engmark.name
@@ -1104,7 +1059,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: ssh-audit
   binnames:
     - ssh-audit
@@ -1117,7 +1072,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: ssh-audit
   binnames:
     - ssh-audit
@@ -1157,9 +1112,9 @@
   srcname: security/ssh-audit
   binname: ssh-audit
   visiblename: security/ssh-audit
-  version: 3.9.0
+  version: 4.0.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Tool for SSH server & client configuration auditing
   maintainers:
     - pkgsrc-users@netbsd.org
@@ -1178,8 +1133,31 @@
     - czchen@debian.org
   categories:
     - admin
-- repo: pureos_landing
-  subrepo: landing/main
+- repo: pypi
+  srcname: ssh-audit
+  binname: ssh-audit
+  visiblename: ssh-audit
+  version: 4.0.0
+  origversion: null
+  status: newest
+  summary: An SSH server & client configuration security auditing tool
+  maintainers:
+    - jtesta@positronsecurity.com
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: ssh-audit
+  binnames:
+    - ssh-audit
+  visiblename: ssh-audit
+  version: 2.5.0
+  origversion: 2.5.0-1
+  status: outdated
+  maintainers:
+    - czchen@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
   srcname: ssh-audit
   binnames:
     - ssh-audit
@@ -1190,7 +1168,29 @@
   maintainers:
     - czchen@debian.org
   categories:
-    - admin
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: ssh-audit
+  binnames:
+    - ssh-audit
+  visiblename: ssh-audit
+  version: 3.3.0
+  origversion: 3.3.0-2
+  status: outdated
+  maintainers:
+    - czchen@debian.org
+  categories:
+    - misc
+- repo: scoop
+  subrepo: main
+  binname: ssh-audit
+  visiblename: ssh-audit
+  version: 4.0.0
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
 - repo: t2
   srcname: ssh-audit
   visiblename: ssh-audit
@@ -1314,9 +1314,9 @@
   binnames:
     - ssh-audit
   visiblename: ssh-audit
-  version: 3.3.0
-  origversion: 3.3.0-2build1
-  status: outdated
+  version: 4.0.0
+  origversion: 4.0.0-1
+  status: newest
   maintainers:
     - czchen@debian.org
   categories:
@@ -1338,9 +1338,9 @@
   srcname: ssh-audit
   binname: ssh-audit
   visiblename: ssh-audit
-  version: 3.9.0
-  origversion: 3.9.0_1
-  status: outdated
+  version: 4.0.0
+  origversion: 4.0.0_1
+  status: newest
   summary: SSH server & client auditing
   maintainers:
     - abenson+void@gmail.com
