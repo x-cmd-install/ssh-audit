@@ -48,7 +48,7 @@ x install ssh-audit
 
 ## 流行度
 
-- **Star**: 4,417 · **Fork**: 257 · **开放 issue**: 311 · **贡献者**: 35
+- **Star**: 4,418 · **Fork**: 257 · **开放 issue**: 311 · **贡献者**: 35
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install ssh-audit
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 1 | 8 | 9 | 11 | 22 |
-| last60d | 2026-11-01 | 1 | 1 | 10 | 12 | 13 | 37 |
-| 90d | 2026-10-02 | 1 | 2 | 10 | 16 | 13 | 42 |
-| last180d | 2026-07-04 | 2 | 3 | 10 | 21 | 16 | 44 |
-| 360d | 2026-01-05 | 2 | 4 | 10 | 30 | 22 | 65 |
-| last720d | 2025-01-10 | 2 | 5 | 10 | 43 | 32 | 82 |
+| 30d | 2026-12-02 | 1 | 1 | 8 | 8 | 11 | 22 |
+| last60d | 2026-11-02 | 1 | 1 | 10 | 12 | 13 | 37 |
+| 90d | 2026-10-03 | 1 | 2 | 10 | 16 | 13 | 42 |
+| last180d | 2026-07-05 | 1 | 3 | 10 | 21 | 16 | 44 |
+| 360d | 2026-01-06 | 2 | 4 | 10 | 30 | 22 | 65 |
+| last720d | 2025-01-11 | 2 | 5 | 10 | 43 | 32 | 82 |
 
 ## Release 资产
 
@@ -75,6 +75,25 @@ x install ssh-audit
 | [ssh-audit.exe](https://github.com/jtesta/ssh-audit/releases/download/v4.0.0/ssh-audit.exe) | 9.7 MiB | `other` |
 | [ssh-audit.exe.sig](https://github.com/jtesta/ssh-audit/releases/download/v4.0.0/ssh-audit.exe.sig) | 119 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/ssh-audit) 上共有 **106** 个发行版报告此项目。**16** 个 ✅ 已是最新上游版本，**82** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `4.0.0` | ✅ latest |
+| Debian 14 | `3.3.0` | ⚠️ outdated |
+| Debian 13 | `3.3.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.3.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.1.0` | ⚠️ outdated |
+| Arch | `4.0.0` | ✅ latest |
+| Homebrew | `4.0.0` | ✅ latest |
+| Fedora rawhide | `3.9.0` | ⚠️ outdated |
+| Nix unstable | `4.0.0` | ✅ latest |
+| Void | `4.0.0` | ✅ latest |
+| Alpine edge | `3.9.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `3.9.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 ssh-audit 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `ssh-audit` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -84,4 +103,4 @@ ssh-audit 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:27:18Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:47:59Z._
